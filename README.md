@@ -60,7 +60,7 @@ Nếu bạn quan tâm đến các dự án kỹ thuật “nặng” hơn, hãy 
 - **[flag-emoji-for-windows-pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro)**  
   Giải pháp font emoji hybrid COLRv1 + CBDT/CBLC cho Windows và Android, hỗ trợ cờ và mở rộng Unicode.
 
-- **[unicode-flag-for-windows](https://github.com/tuannvbg/unicode-flag-for-windows)**  
+- **[unicode-flag-for-windows](https://github.com/tuannvbg/unicode-flags-for-windows)**  
   Dự án liên quan về emoji cờ Unicode, tập trung mở rộng hỗ trợ cờ và emoji trên nhiều nền tảng.
 
 ---
@@ -86,7 +86,7 @@ Nếu bạn quan tâm đến các dự án kỹ thuật “nặng” hơn, hãy 
 - **[flag-emoji-for-windows-pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro)**  
   一个面向 Windows 和 Android 的 COLRv1 + CBDT/CBLC 混合 emoji 字体解决方案，支持旗帜和扩展 Unicode 覆盖。
 
-- **[unicode-flag-for-windows](https://github.com/tuannvbg/unicode-flag-for-windows)**  
+- **[unicode-flag-for-windows](https://github.com/tuannvbg/unicode-flags-for-windows)**  
   一个相关的 Unicode 旗帜 emoji 项目，专注于扩展跨平台的旗帜和 emoji 支持。
 
 ---
