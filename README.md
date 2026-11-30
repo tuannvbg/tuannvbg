@@ -34,7 +34,7 @@ For more technically demanding projects, check out my font emoji repositories:
 - **[flag-emoji-for-windows-pro](https://github.com/tuannvbg/flag-emoji-for-windows-pro)**  
   A hybrid COLRv1 + CBDT/CBLC emoji font solution for Windows and Android, designed to support flags and extended Unicode coverage.
 
-- **[unicode-flag-for-windows](https://github.com/tuannvbg/unicode-flag-for-windows)**  
+- **[unicode-flag-for-windows](https://github.com/tuannvbg/unicode-emoji-flag-for-windows)**  
   A related Unicode flag emoji project focused on extending flag and emoji support across platforms.
 
 ---
